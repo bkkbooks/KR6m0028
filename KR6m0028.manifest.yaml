@@ -1,0 +1,123 @@
+canonical_identifier: bkk:krp/KR6m0028/v1
+canonical_location: https://kanripo.org/bkk/KR6m0028/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6m0028_001.yaml, hash: 'sha256:76d7c474ce5b3d397f8817dab3dce23b2afed6f7af069a1c0d031b0cb1868e27'}
+  - {seq: 2, filename: KR6m0028_002.yaml, hash: 'sha256:ab4b425b372f2581d3748877c5f33ee595892fc195106a577938a3b39662b8f3'}
+  - {seq: 3, filename: KR6m0028_003.yaml, hash: 'sha256:6155e3e44bada02e89d151d39264c3d7f3287ed12002a4cfbcff3a7f3a5b0dd3'}
+  - {seq: 4, filename: KR6m0028_004.yaml, hash: 'sha256:90635610fde5bc8c4d25f9649794835fcf0e1972bbe784a699d048558c50ced5'}
+  - {seq: 5, filename: KR6m0028_005.yaml, hash: 'sha256:cbe55fc4fe4cf54848bfbdcc38b7624a35a4b2846c5bd4d736b4b357d7eb2e93'}
+  - {seq: 6, filename: KR6m0028_006.yaml, hash: 'sha256:6e2877648a0a875909688656e5f814f33ddd81c7cba43f0096993bfe8a1b7cbf'}
+  - {seq: 7, filename: KR6m0028_007.yaml, hash: 'sha256:63c2285fe076e8d0165a78f3b944e0e80f040e7469e1a073011cf60a72efd311'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6m0028_001.markers.yaml, hash: 'sha256:98acab094ae801fde7c01663f95e7d65e63baf5899abb66f7f25bc5a650533f3'}
+  - {seq: 2, role: markers, filename: assets/KR6m0028_002.markers.yaml, hash: 'sha256:3bd8d940538050d3ff557023446ec8b35437294a3230860685fc84108e1ba36e'}
+  - {seq: 3, role: markers, filename: assets/KR6m0028_003.markers.yaml, hash: 'sha256:d7116be54f850209f1cff0080ab5b83bd54ff3d3b418c471e8ca263e0fe1d0ed'}
+  - {seq: 4, role: markers, filename: assets/KR6m0028_004.markers.yaml, hash: 'sha256:d9cc56631dea23b49ac44ba9529e047135b2aa0767c51c3b35f70cbee203ab70'}
+  - {seq: 5, role: markers, filename: assets/KR6m0028_005.markers.yaml, hash: 'sha256:a994a88be10cfe230662677b0232b03cca18f53af8e56fe3e474204fe966c866'}
+  - {seq: 6, role: markers, filename: assets/KR6m0028_006.markers.yaml, hash: 'sha256:4323efbb886df94d134d5e6b8508bf5ab95274e67a6fa8dbd0f82c23ae9cf117'}
+  - {seq: 7, role: markers, filename: assets/KR6m0028_007.markers.yaml, hash: 'sha256:2f47f8c4bb47921b09e6f312d70b084a5313c819be3d8867f804a2ec7215adeb'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 18349
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 19077
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 16263
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 26455
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 31108
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 22694
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 24467
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6m0028_T_007-0479c24.h.7
+    span:
+    - body
+    - 0
+    - 24467
+  label: 三論玄義檢幽集第七
+  type: section
+  level: 2
+metadata:
+  title: 三論玄義檢幽集
+  identifiers:
+    krp: KR6m0028
+    canon: T
+    vol: '70'
+    'no': '2300'
+  tags:
+    kr-categories: KR6m
+  source:
+    repository: tls-texts
+    path: data/tls/KR6m0028.xml
+  edition:
+    short: bkk
+hash: sha256:877852f5893373bd15fe2976883602ce7bd31024c452e2c2c8b7bc70bb6be819
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
